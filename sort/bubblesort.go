@@ -1,15 +1,8 @@
 // Package sort defines some typical sorting algorithms.
 package sort
 
-// Bubble Sort Algorithm
-
-import (
-	"fmt"
-)
-
+// BubbleSort sorts list in place and returns it.
 func BubbleSort(list []int) []int {
-	fmt.Println("Original list:", list)
-
 	l := len(list)
 
 	for i := 0; i < l-1; i++ {
