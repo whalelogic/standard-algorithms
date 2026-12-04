@@ -1,19 +1,11 @@
 // Package sort implements the sorting algorithms for integers.
 package sort
 
-import (
-	"fmt"
-)
-
-
-// Quick Sort Algorithm
-
 // QuickSort sorts a list of integers using the quick sort algorithm.
 // Similar to Merge Sort, Quick Sort is a divide-and-conquer algorithm.
 // It uses recursion to sort sub-lists created by partitioning the main list around a pivot element.
 
 func QuickSort(list []int) []int {
-	fmt.Println("Original list:", list)
 	if len(list) <= 1 {
 		return list
 	}
@@ -38,5 +30,3 @@ func QuickSort(list []int) []int {
 
 	return append(append(left, middle...), right...)
 }
-
-

@@ -1,10 +1,6 @@
 package sort
 
-import (
-	"fmt"
-)
-
-
+// Merge combines two sorted slices into a new sorted slice.
 func Merge(left, right []int) []int {
 	result := []int{}
 	i, j := 0, 0
@@ -25,29 +21,15 @@ func Merge(left, right []int) []int {
 	return result
 }
 
-
 func MergeSort(list []int) []int {
-	fmt.Println("Original list:", list)
 	if len(list) <= 1 {
 		return list
 	}
 
-	// divide the list
 	mid := len(list) / 2
-	fmt.Println("mid: ", mid)
-	// make 2 halves
 	left := list[:mid]
 	right := list[mid:]
-	// sort each half
 	left = MergeSort(left)
 	right = MergeSort(right)
-	// merge sorted halves
 	return Merge(left, right)
 }
-
-
-
-
-
-	
-

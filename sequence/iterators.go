@@ -1,8 +1,4 @@
-package main
-
-import (
-	"fmt"
-)
+package sequence
 
 type Iterator[T any] struct {
 	collection []T
@@ -24,14 +20,4 @@ func (it *Iterator[T]) Next() T {
 	element := it.collection[it.index]
 	it.index++
 	return element
-}
-
-func main() {
-	numbers := []int{1, 2, 3, 4, 5}
-	iterator := NewIterator(numbers)
-
-	for iterator.HasNext() {
-		fmt.Println(iterator.Next())
-	}
-
 }
